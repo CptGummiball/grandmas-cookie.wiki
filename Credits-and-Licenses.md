@@ -1,7 +1,8 @@
 # Credits and licences
 
 - **Grandma's Cookie** is a modpack by **cptgummiball**: idea, story, game design, implementation, quests, balancing,
-  tests, logo and title art.
+  tests and logo.
+- **Title art** by **waria_** (commissioned, used with permission).
 - **Grandma's voice** was made with ElevenLabs.
 - **Mods:** about 100 mods by their authors. The full list with every author rolls in the in-game credits after
   Grandma tastes the cookie (`/oma credits` shows them again).

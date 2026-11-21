@@ -1,7 +1,8 @@
 # Credits und Lizenzen
 
 - **Omas Keks** ist ein Modpack von **cptgummiball**: Idee, Geschichte, Spieldesign, Umsetzung, Quests, Balancing,
-  Tests, Logo und Titelgrafik.
+  Tests und Logo.
+- **Titelbild** von **waria_** (Auftragswerk, mit Erlaubnis verwendet).
 - **Omas Stimme** wurde mit ElevenLabs erzeugt.
 - **Mods:** rund 100 Mods von ihren Autorinnen und Autoren. Die vollständige Liste mit allen Namen läuft im Abspann im
   Spiel, nachdem Oma den Keks probiert hat (`/oma credits` zeigt ihn noch einmal).
