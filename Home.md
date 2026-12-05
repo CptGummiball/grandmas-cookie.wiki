@@ -4,7 +4,6 @@
 
 *She only wants one cookie. You will need a factory.*
 
-**Status: alpha, in development. There is no public download yet;** the pack will be published on CurseForge only.
 [Deutsche Seiten → Startseite](Home-DE)
 
 Grandma's Cookie is a Minecraft 1.21.1 / NeoForge expert technology modpack with a story. Grandma wants to bake the
